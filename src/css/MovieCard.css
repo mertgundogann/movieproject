@@ -1,0 +1,56 @@
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.movie-card {
+  width: 20%;
+  background-color: white;
+  border-radius: 8px;
+  box-sizing: border-box;
+  margin-bottom: 3rem;
+
+}
+
+.movie {
+text-align: left;
+
+}
+
+.movie img {
+  width: 100%;
+  height: 650px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.info{
+    text-align: left;
+    margin-left: 2rem;
+}
+.searchInput{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+.searchArea{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    
+}
+.searchText{
+    width: 300px;
+}
+.searchButton{
+    margin-left: 5rem;
+    width: 7rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    color: white;
+    background-color: red;
+    border-radius: 8px;
+    cursor: pointer;
+}
